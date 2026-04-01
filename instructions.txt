@@ -1,0 +1,22 @@
+install python 3.7.0 and i did all settings inside hello-eth ethereum tool
+
+
+install node-v12.13.1-64.msi software 
+then install packages from requirements.txt file
+
+i did all setup just follow screens shots
+
+python application can be started from PPQC/run.bat
+and blockchain server can be start from hello-eth folder and server starting details are already given in screenshots
+
+After contract deployment in etherum black window you will get contract address under BankingContract section and that contract
+you replace in PPQC/PPQC.py python file
+
+in views.py file you can see contract address like '0x1DD4fb45C1cdC8C3f32cbaA60464c8107D4D4058' this at line no 48 and 65 and just replace this with new
+contract address
+
+
+
+
+
+
